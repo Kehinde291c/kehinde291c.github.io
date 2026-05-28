@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kehinde Osunniran — AI Engineer & Data Analyst</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,900&family=Spline+Sans+Mono:wght@400;500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap');
+
+:root{
+  --bg:#0f1115;--panel:#171a21;--panel-2:#1d212a;--line:#272b35;
+  --ink:#f4f1ea;--muted:#9aa0ad;--accent:#e8c468;--accent-2:#6fae8e;--accent-3:#c97b5c;--accent-4:#7d8bc4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.6;
+  background-image:radial-gradient(circle at 12% 0%,rgba(232,196,104,0.07),transparent 42%),radial-gradient(circle at 88% 100%,rgba(111,174,142,0.06),transparent 42%);min-height:100vh}
+.wrap{max-width:1040px;margin:0 auto;padding:64px 32px 48px}
+
+.hero{margin-bottom:56px}
+.eyebrow{font-family:'Spline Sans Mono',monospace;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.hero h1{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(40px,7vw,68px);line-height:1.02;letter-spacing:-0.025em;margin-bottom:20px}
+.hero h1 .dot{color:var(--accent)}
+.hero .lede{font-size:18px;color:#d8d4cb;max-width:700px;margin-bottom:28px}
+.hero .lede b{color:var(--ink);font-weight:600}
+.links{display:flex;gap:12px;flex-wrap:wrap}
+.links a{font-family:'Spline Sans Mono',monospace;font-size:13px;color:var(--ink);text-decoration:none;
+  background:var(--panel);border:1px solid var(--line);padding:10px 18px;border-radius:10px;transition:all .18s ease}
+.links a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.links a.primary{background:var(--accent);color:#1a1a1a;border-color:var(--accent);font-weight:600}
+.links a.primary:hover{color:#1a1a1a;filter:brightness(1.08)}
+
+.sec-head{display:flex;align-items:baseline;gap:14px;margin:0 0 24px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.sec-head h2{font-family:'Fraunces',serif;font-weight:600;font-size:26px;letter-spacing:-0.01em}
+.sec-head span{font-family:'Spline Sans Mono',monospace;font-size:12px;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:48px}
+.proj{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px;position:relative;overflow:hidden;transition:all .2s ease;display:flex;flex-direction:column}
+.proj::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:var(--bar,var(--accent))}
+.proj:hover{transform:translateY(-4px);border-color:#3a3f4c}
+.proj .ptop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px}
+.proj h3{font-family:'Fraunces',serif;font-weight:600;font-size:19px;line-height:1.2}
+.proj .badge{flex-shrink:0;font-family:'Spline Sans Mono',monospace;font-size:9.5px;padding:3px 8px;border-radius:5px;letter-spacing:0.05em;text-transform:uppercase;white-space:nowrap}
+.badge.live{background:rgba(111,174,142,0.16);color:var(--accent-2)}
+.badge.code{background:rgba(232,196,104,0.14);color:var(--accent)}
+.proj p{font-size:13.5px;color:#cdc9c0;margin-bottom:16px;flex-grow:1}
+.proj .stack{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.proj .stack span{font-family:'Spline Sans Mono',monospace;font-size:10.5px;color:var(--muted);border:1px solid var(--line);padding:2px 8px;border-radius:5px}
+.proj .pacts{display:flex;gap:10px}
+.proj .pacts a{font-family:'Spline Sans Mono',monospace;font-size:12px;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:7px 14px;border-radius:8px;transition:all .16s ease}
+.proj .pacts a:hover{border-color:var(--accent-2);color:var(--accent-2)}
+.proj .pacts a.live{background:var(--accent-2);color:#11140f;border-color:var(--accent-2);font-weight:600}
+.proj .pacts a.live:hover{color:#11140f;filter:brightness(1.08)}
+
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:56px}
+.skills span{font-family:'Spline Sans Mono',monospace;font-size:12.5px;color:#cdc9c0;background:var(--panel);border:1px solid var(--line);padding:8px 15px;border-radius:999px}
+footer{border-top:1px solid var(--line);padding-top:24px;color:var(--muted);font-family:'Spline Sans Mono',monospace;font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--accent-2);text-decoration:none}
+
+@media(max-width:760px){.grid{grid-template-columns:1fr}.wrap{padding:44px 20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <div class="eyebrow">AI Engineer · Data Analyst · Bowie, MD</div>
+    <h1>Kehinde Osunniran<span class="dot">.</span></h1>
+    <p class="lede">
+      I build intelligent applications and translate complex data into clear, actionable insights —
+      bridging modern AI development with analytics to deliver real-world impact. I work the full stack of the job:
+      <b>cleaning and modeling data in Python and SQL</b>, then <b>shipping interactive tools and dashboards</b>
+      that anyone can use. Computer Science degree, IBM &amp; Google certified.
+    </p>
+    <div class="links">
+      <a class="primary" href="mailto:Kehinde.Osunniran16@gmail.com">Email me</a>
+      <a href="https://www.linkedin.com/in/kehinde-osunniran-56817b1b0" target="_blank">LinkedIn</a>
+      <a href="https://github.com/Kehinde291c" target="_blank">GitHub</a>
+    </div>
+  </section>
+
+  <div class="sec-head"><h2>Data Analytics</h2><span>pipelines, SQL &amp; dashboards</span></div>
+  <div class="grid">
+
+    <div class="proj" style="--bar:var(--accent-2)">
+      <div class="ptop">
+        <h3>E-Commerce Sales Analytics Dashboard</h3>
+        <span class="badge live">Live</span>
+      </div>
+      <p>End-to-end pipeline on 540K real UK e-commerce transactions. Cleaned ~25% invalid records, ran RFM-style
+         segmentation with a SQL window function, and shipped an interactive dashboard with a downloadable cleaned dataset.</p>
+      <div class="stack"><span>Python</span><span>pandas</span><span>SQL</span><span>Chart.js</span></div>
+      <div class="pacts">
+        <a class="live" href="https://kehinde291c.github.io/sales-analytics-dashboard/" target="_blank">View live ↗</a>
+        <a href="https://github.com/Kehinde291c/sales-analytics-dashboard" target="_blank">Code</a>
+      </div>
+    </div>
+
+    <div class="proj" style="--bar:var(--accent-3)">
+      <div class="ptop">
+        <h3>NBA Playoffs 2026 — End-to-End Analytics</h3>
+        <span class="badge code">Repo</span>
+      </div>
+      <p>Ingested 73 game records into a 3-table SQL schema, authored 10 analytical queries (window functions, CTEs),
+         and exposed metrics through an Excel KPI workbook, Tableau dashboard, and an 11-slide executive deck.</p>
+      <div class="stack"><span>SQL</span><span>Excel</span><span>Tableau</span></div>
+      <div class="pacts">
+        <a href="https://github.com/Kehinde291c/nba-playoffs-2026" target="_blank">Code</a>
+      </div>
+    </div>
+
+    <div class="proj" style="--bar:var(--accent-4)">
+      <div class="ptop">
+        <h3>E-Commerce Customer Churn Prediction</h3>
+        <span class="badge code">Repo</span>
+      </div>
+      <p>Predictive churn model on 5,000 customers using Random Forest (99% ROC-AUC), flagging at-risk revenue.
+         Built RFM segmentation into 5 groups and ranked the top churn drivers through feature-importance analysis.</p>
+      <div class="stack"><span>Python</span><span>scikit-learn</span><span>Random Forest</span><span>RFM</span></div>
+      <div class="pacts">
+        <a href="https://github.com/Kehinde291c/ecommerce-customer-analytics" target="_blank">Code</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sec-head"><h2>AI Applications</h2><span>built with the Claude API &amp; NLP</span></div>
+  <div class="grid">
+
+    <div class="proj" style="--bar:var(--accent)">
+      <div class="ptop">
+        <h3>ResuMatch — AI Resume Optimizer</h3>
+        <span class="badge live">Live</span>
+      </div>
+      <p>AI career tool that analyzes resumes against job descriptions, scoring job-fit through keyword extraction
+         and structured parsing, with a JSON pipeline surfacing ATS-compatibility and skill-alignment insights.</p>
+      <div class="stack"><span>Claude API</span><span>NLP</span><span>JSON</span><span>HTML/JS</span></div>
+      <div class="pacts">
+        <a class="live" href="https://kehinde291c.github.io/resumatch" target="_blank">View live ↗</a>
+        <a href="https://github.com/Kehinde291c/resumatch" target="_blank">Code</a>
+      </div>
+    </div>
+
+    <div class="proj" style="--bar:var(--accent-2)">
+      <div class="ptop">
+        <h3>MoodLens — Sentiment Analyzer</h3>
+        <span class="badge live">Live</span>
+      </div>
+      <p>Sentiment intelligence tool detecting 8 emotional tones in text, with an interactive dashboard featuring
+         color-coded keyword highlighting and real-time analysis tracking.</p>
+      <div class="stack"><span>Claude API</span><span>NLP</span><span>Prompt Eng.</span><span>HTML/JS</span></div>
+      <div class="pacts">
+        <a class="live" href="https://kehinde291c.github.io/moodlens" target="_blank">View live ↗</a>
+        <a href="https://github.com/Kehinde291c/moodlens" target="_blank">Code</a>
+      </div>
+    </div>
+
+    <div class="proj" style="--bar:var(--accent-3)">
+      <div class="ptop">
+        <h3>SmartDeck — AI Flashcard Generator</h3>
+        <span class="badge live">Live</span>
+      </div>
+      <p>Study tool that turns any topic into a ready-to-use deck of flashcards, using the Claude API to generate
+         clean question-and-answer pairs on demand.</p>
+      <div class="stack"><span>Claude API</span><span>NLP</span><span>HTML/JS</span></div>
+      <div class="pacts">
+        <a class="live" href="https://kehinde291c.github.io/smartdeck" target="_blank">View live ↗</a>
+        <a href="https://github.com/Kehinde291c/smartdeck" target="_blank">Code</a>
+      </div>
+    </div>
+
+    <div class="proj" style="--bar:var(--accent-4)">
+      <div class="ptop">
+        <h3>Nexus AI — Conversational Assistant</h3>
+        <span class="badge live">Live</span>
+      </div>
+      <p>A conversational AI assistant with a clean chat interface, wired to the Claude API for multi-turn
+         dialogue and natural-language responses.</p>
+      <div class="stack"><span>Claude API</span><span>JavaScript</span><span>REST APIs</span></div>
+      <div class="pacts">
+        <a class="live" href="https://kehinde291c.github.io/nexus-ai" target="_blank">View live ↗</a>
+        <a href="https://github.com/Kehinde291c/nexus-ai" target="_blank">Code</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sec-head"><h2>Toolkit</h2><span>day-to-day stack</span></div>
+  <div class="skills">
+    <span>Python</span><span>pandas</span><span>NumPy</span><span>SQL</span><span>MySQL</span><span>SQLite</span>
+    <span>PostgreSQL</span><span>Claude API</span><span>NLP</span><span>scikit-learn</span><span>Tableau</span>
+    <span>Excel</span><span>Matplotlib</span><span>Seaborn</span><span>JavaScript</span><span>React</span>
+    <span>REST APIs</span><span>Git / GitHub</span><span>RFM Segmentation</span><span>Data Storytelling</span>
+  </div>
+
+  <footer>
+    <span>© 2026 Kehinde Osunniran · Bowie, MD</span>
+    <span><a href="mailto:Kehinde.Osunniran16@gmail.com">Kehinde.Osunniran16@gmail.com</a> · 202-403-1311</span>
+  </footer>
+
+</div>
+</body>
+</html>
